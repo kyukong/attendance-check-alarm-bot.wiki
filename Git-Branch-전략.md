@@ -5,7 +5,9 @@
 - 기능 구현을 마치면 바로 `main` 브랜치에 머지한다.
 - 기능 구현을 위한 브랜치는 개발 순서 및 기능의 의미를 파악하기 위해 다음과 같은 형식을 따른다.
   - `{Issue번호}-{구현할 기능에 대한 간략한 설명}`
-- feature, develop, release 를 구분하지 않는다.
+- 브랜치명으로 feature, develop, release 를 구분하지 않는다.
+- 다만, 개발 과정에서 생성된 브랜치들을 폴더로 묶기 위해 `main` 브랜치 이외에는 브랜치명 앞에 `feature/` 를 붙인다.
+  - ex) feature/1-setting-project
 
 ## 개발 과정
 
