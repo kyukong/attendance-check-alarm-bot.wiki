@@ -1,7 +1,3 @@
-<h2><a href="https://github.com/kyukong/attendance-check-alarm-bot/wiki"> 🏠 Home </a></h2>
+## [Home](https://github.com/kyukong/attendance-check-alarm-bot/wiki)
 
-<details>
-<summary> <h3> 💻 프로젝트 관련 </h3> </summary>
-<ul>
-</ul>
-</details>
+### [Git Branch 전략](https://github.com/kyukong/attendance-check-alarm-bot/wiki/Git-Branch-%EC%A0%84%EB%9E%B5)
